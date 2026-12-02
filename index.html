@@ -13,22 +13,22 @@
   *{box-sizing:border-box}
   body{
     margin:0;background:var(--bg);color:var(--ink);
-    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans JP","Noto Sans KR",sans-serif;
     font-size:16px;line-height:1.78;
   }
-  .wrap{max-width:760px;margin:0 auto;padding:48px 22px 88px}
+  .wrap{max-width:780px;margin:0 auto;padding:48px 22px 88px}
   .top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--rule);padding-bottom:18px;margin-bottom:30px}
   .brand{font-weight:800;letter-spacing:.02em;font-size:15px}
   .brand span{color:var(--accent)}
   .toggle{display:flex;border:1px solid var(--rule);border-radius:999px;overflow:hidden;background:#fff}
   .toggle button{
-    border:0;background:transparent;padding:7px 18px;font-size:13px;font-weight:700;
+    border:0;background:transparent;padding:7px 14px;font-size:13px;font-weight:700;
     color:var(--muted);cursor:pointer;font-family:inherit;
   }
   .toggle button.on{background:var(--accent);color:#fff}
   h1{font-size:28px;line-height:1.3;margin:0 0 6px;letter-spacing:-.01em}
-  .updated{color:var(--muted);font-size:13px;margin-bottom:28px}
-  h2{font-size:18px;margin:36px 0 8px;padding-top:6px;border-top:1px solid var(--rule)}
+  .updated{color:var(--muted);font-size:13px;margin-bottom:26px}
+  h2{font-size:18px;margin:34px 0 8px;padding-top:6px;border-top:1px solid var(--rule)}
   h2:first-of-type{border-top:0;padding-top:0}
   h3{font-size:15px;margin:20px 0 6px}
   p{margin:8px 0}
@@ -38,7 +38,7 @@
   .note.green{border-left-color:var(--accent2)}
   table{border-collapse:collapse;width:100%;font-size:14.5px;margin:14px 0}
   th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--rule);vertical-align:top}
-  th{color:var(--muted);font-size:12px;letter-spacing:.06em;text-transform:uppercase;width:34%}
+  th{color:var(--muted);font-size:12px;letter-spacing:.06em;width:32%}
   a{color:var(--accent);word-break:break-all}
   footer{margin-top:48px;border-top:1px solid var(--rule);padding-top:18px;font-size:13px;color:var(--muted)}
   [hidden]{display:none!important}
@@ -52,7 +52,9 @@
     <div class="brand">FocusCamp <span>·</span> 专注营地</div>
     <div class="toggle">
       <button id="btn-zh" class="on" onclick="setLang('zh')">中文</button>
-      <button id="btn-en" onclick="setLang('en')">English</button>
+      <button id="btn-en" onclick="setLang('en')">EN</button>
+      <button id="btn-ja" onclick="setLang('ja')">日本語</button>
+      <button id="btn-ko" onclick="setLang('ko')">한국어</button>
     </div>
   </div>
 
@@ -61,77 +63,102 @@
     <h1>隐私政策</h1>
     <div class="updated">最后更新：2026 年 12 月 2 日 · 生效日期：2026 年 12 月 2 日</div>
 
-    <p>本隐私政策说明 FocusCamp（专注营地，以下简称「本应用」）如何收集、使用、存储和保护你的信息。运营者为 <strong>FocusCamp（个人开发者）</strong>（以下简称「我们」）。使用本应用即表示你已阅读并同意本政策。</p>
+    <p>本隐私政策说明 FocusCamp（专注营地，以下简称「本应用」）如何收集、使用、存储和保护你的个人信息。个人信息处理者为 <strong>FocusCamp（个人开发者）</strong>（以下简称「我们」），联系方式见第 12 节。使用本应用即表示你已阅读并同意本政策。</p>
 
     <div class="note">
-      <strong>一句话概括：</strong>你的学习记录、专注数据、营地布置和衣橱数据全部保存在你自己的设备上；我们不设服务器、不做用户画像、不投放广告、不向第三方出售或共享你的个人信息。
+      <strong>一句话概括：</strong>你的学习记录、专注数据、营地布置和衣橱数据全部保存在你自己的设备上；我们不运营用户数据库服务器，不做用户画像，不投放广告，不向第三方出售或共享你的个人信息。
     </div>
 
-    <h2>1. 我们收集和使用的信息</h2>
-
-    <h3>1.1 仅保存在你设备上的数据</h3>
+    <h2>1. 我们处理哪些信息</h2>
     <table>
-      <tr><th>数据类型</th><td>专注时长、学习计划、科目、学习记录与统计、每日任务与徽章进度、营地布置方案与机位预设、衣橱与物品持有情况、金币与积分、昵称与头像等偏好设置</td></tr>
-      <tr><th>存储位置</th><td>你设备上的应用本地数据库与文件目录</td></tr>
-      <tr><th>用途</th><td>提供计时、统计、布置、换装、奖励等核心功能，并在本机展示</td></tr>
-      <tr><th>是否上传</th><td>否。除非你主动开启 iCloud 备份</td></tr>
+      <tr><th>数据类型</th><td>专注时长、学习计划与科目、学习记录与统计、每日任务与徽章进度、营地布置方案与机位预设、衣橱与物品持有情况、金币与积分、昵称与头像等偏好设置</td></tr>
+      <tr><th>处理方式</th><td>仅在你的设备本地存储与计算</td></tr>
+      <tr><th>用途</th><td>提供计时、统计、布置、换装、奖励等服务，并在本机展示</td></tr>
+      <tr><th>保存期限</th><td>保留至你删除相应数据或卸载本应用</td></tr>
     </table>
 
-    <h3>1.2 相机与专注监督</h3>
-    <p>本应用可选用摄像头进行「AI 专注监督」。该功能使用<strong>运行在设备本地的机器学习模型</strong>分析画面，仅在本机判断你是否在场、是否专注。</p>
+    <h2>2. 相机与端侧 AI 专注监督</h2>
+    <p>本应用可选用摄像头进行专注监督，使用<strong>运行在设备本地的机器学习模型</strong>判断你是否在场、是否专注。</p>
     <ul>
-      <li>视频帧<strong>不会</strong>上传至任何服务器，也<strong>不会</strong>保存为图片或视频文件；</li>
-      <li>仅在本机生成「专注 / 分心」的判断结果，用于计时统计；</li>
-      <li>你可以随时不开启该功能，或在使用中关闭摄像头，不影响基础专注计时。</li>
+      <li>视频帧<strong>不会</strong>上传，也不会保存为图片或视频文件；</li>
+      <li>仅在本机生成「专注 / 分心」的判断结果用于统计；</li>
+      <li>开启前会单独请求相机权限；你可以拒绝或不开启，不影响基础计时功能；</li>
+      <li>你可随时在系统设置中撤销相机权限（撤回同意不影响撤回前已进行的处理的效力）。</li>
     </ul>
 
-    <h3>1.3 iCloud 备份（可选）</h3>
-    <p>如果你在设置中主动开启 iCloud 备份，我们会把本地数据库的一致性快照写入<strong>你自己 Apple ID 名下的 iCloud 容器</strong>。该数据由 Apple 存储与加密，我们无法访问其内容。你可以随时在设置中关闭并删除云端备份。</p>
+    <h2>3. iCloud 备份（可选）</h2>
+    <p>如果你主动开启 iCloud 备份，我们会把本地数据库的一致性快照写入<strong>你自己 Apple ID 名下的 iCloud 容器</strong>。该数据由 Apple 存储与加密，我们无法访问其内容。</p>
+    <p>由于 Apple 的服务器可能位于你所在国家/地区之外，开启该功能意味着你<strong>单独同意</strong>将备份数据跨境传输至境外存储；你可以随时关闭并删除云端备份。</p>
 
-    <h3>1.4 内购与订阅</h3>
-    <p>会员订阅与永久解锁通过 Apple App Store 内购完成。<strong>我们不接触、不存储你的支付信息</strong>（银行卡号、账单地址等均由 Apple 处理）。我们仅接收 Apple 返回的购买凭证，用于在本机校验会员权益。</p>
+    <h2>4. 内购与订阅</h2>
+    <p>会员与永久解锁通过 Apple App Store 完成。我们<strong>不接触、不存储你的支付信息</strong>（银行卡号、账单地址等均由 Apple 处理），仅接收 Apple 返回的购买凭证用于在本机校验权益。</p>
 
-    <h3>1.5 我们不收集的信息</h3>
+    <h2>5. 我们不收集的信息</h2>
     <ul>
-      <li>不收集通讯录、短信、通话记录、位置轨迹；</li>
+      <li>不收集通讯录、短信、通话记录、精确位置轨迹；</li>
       <li>不收集广告标识符（IDFA），不做跨应用追踪；</li>
-      <li>不接入第三方广告或数据分析 SDK；</li>
+      <li>不接入第三方广告或行为分析 SDK；</li>
       <li>不要求注册账号，不收集手机号或身份证信息。</li>
     </ul>
 
-    <h2>2. 信息的共享与披露</h2>
-    <p>我们不会向任何第三方出售、出租或共享你的个人信息。仅在以下情形可能涉及数据处理：</p>
+    <h2>6. 共享、委托与披露</h2>
+    <p>我们不出售、不出租、不共享你的个人信息。仅在以下情形涉及处理：</p>
     <ul>
-      <li><strong>Apple Inc.</strong>：内购支付、收据校验、iCloud 同步（仅当你开启）；</li>
-      <li><strong>法律要求</strong>：依法律法规或有权机关的有效要求。</li>
+      <li><strong>Apple Inc.</strong>：内购支付与收据校验、iCloud 同步（仅当你开启）；</li>
+      <li><strong>法律要求</strong>：依法律法规或有权机关的有效法律程序。</li>
+    </ul>
+    <p>本应用未接入其他受托处理方。</p>
+
+    <h2>7. 存储与安全</h2>
+    <ul>
+      <li>数据存储于设备本地，受 iOS 应用沙盒保护；</li>
+      <li>iCloud 备份由 Apple 加密传输与存储；</li>
+      <li>我们不运营存储学习内容的服务器；</li>
+      <li>我们采取合理的安全措施，但任何技术手段都无法保证绝对安全。</li>
     </ul>
 
-    <h2>3. 数据存储与安全</h2>
+    <h2>8. 你的权利</h2>
+    <p>依据《中华人民共和国个人信息保护法》及相关法律，你有权查阅、复制、更正、补充、删除你的个人信息，有权撤回同意、限制或拒绝处理，并可请求将个人信息转移至你指定的处理者。由于数据主要存储在你的设备上，你可以直接通过应用内功能或卸载应用完成上述操作。如需协助，请联系我们，我们将在 15 个工作日内答复。</p>
+
+    <h2>9. 其他地区的额外权利</h2>
+    <h3>欧盟/欧洲经济区、英国（GDPR / UK GDPR）</h3>
     <ul>
-      <li>数据默认存储在你设备本地，受 iOS 应用沙盒保护；</li>
-      <li>iCloud 备份数据由 Apple 加密传输与存储；</li>
-      <li>我们不运营存储用户学习内容的服务器，因此不存在服务器端数据泄露风险。</li>
+      <li>处理的合法性基础：履行合同（提供核心功能与内购）、同意（相机、iCloud 备份）、正当利益（保障应用安全与稳定性）；</li>
+      <li>你享有访问、更正、删除、限制处理、反对处理、数据可携带、撤回同意的权利；</li>
+      <li>你可向所在地数据保护监管机构投诉；</li>
+      <li>我们不进行自动化决策或用户画像；</li>
+      <li>如涉及向第三国传输（Apple Inc. 位于美国），依据 Apple 的标准合同条款等机制进行。</li>
+    </ul>
+    <h3>美国加利福尼亚州（CCPA / CPRA）</h3>
+    <ul>
+      <li><strong>我们不出售、也不共享你的个人信息</strong>（"Do Not Sell or Share My Personal Information"：不适用，因为我们不进行此类行为）；</li>
+      <li>你享有知情、删除、更正、限制使用敏感个人信息、不受歧视的权利；</li>
+      <li>我们不会因你行使上述权利而降低服务质量。</li>
+    </ul>
+    <h3>日本（个人信息保护法 / APPI）</h3>
+    <ul>
+      <li>利用目的：如第 1 节所述，限于提供本应用功能；</li>
+      <li>第三者提供：除第 6 节所述情形外不提供；</li>
+      <li>境外第三者提供：使用 iCloud 备份时，数据将由位于美国的 Apple Inc. 存储；</li>
+      <li>你可请求开示、更正、追加、停止利用及删除，可通过第 12 节联系方式提出。</li>
+    </ul>
+    <h3>韩国（个人信息保护法 / PIPA）</h3>
+    <ul>
+      <li>处理目的、项目与保存期限：如第 1 节所述；</li>
+      <li>信息主体的权利：查阅、更正、删除、停止处理，可通过第 12 节联系方式行使；</li>
+      <li>销毁程序：卸载应用或删除数据即完成销毁，电子文件以不可恢复方式删除；</li>
+      <li>个人信息保护负责人：见第 12 节。</li>
     </ul>
 
-    <h2>4. 数据保留与删除</h2>
-    <ul>
-      <li>本地数据保留至你主动删除或卸载本应用；</li>
-      <li>卸载应用会一并删除本地数据库；</li>
-      <li>iCloud 备份可在应用设置中关闭并删除，或通过 iCloud 设置管理；</li>
-      <li>如需我们协助删除任何信息，可通过下方邮箱联系。</li>
-    </ul>
+    <h2>10. 儿童</h2>
+    <p>本应用不面向 13 周岁以下儿童单独提供服务，我们不会有意收集儿童个人信息。欧盟部分成员国及韩国对未成年人有更高保护标准，如你是监护人并发现有相关信息，请联系我们删除。</p>
 
-    <h2>5. 你的权利</h2>
-    <p>你有权访问、更正、导出和删除你的数据。由于数据主要存储在你的设备上，你可以直接通过应用内功能或卸载应用完成上述操作。如需进一步协助，请联系我们。</p>
+    <h2>11. 政策变更</h2>
+    <p>如本政策发生实质性变更，我们会在应用内或本页面显著位置提示，并更新顶部日期。继续使用即视为接受变更；涉及处理目的、种类或方式的重要变更，我们会重新取得你的同意。</p>
 
-    <h2>6. 儿童隐私</h2>
-    <p>本应用不面向 13 周岁以下儿童单独提供服务。我们不会有意收集儿童个人信息。若你是监护人并发现有相关信息，请联系我们处理。</p>
-
-    <h2>7. 政策变更</h2>
-    <p>如本政策发生实质性变更，我们会在应用内或本页面显著位置提示，并更新页面顶部的「最后更新」日期。继续使用本应用即视为接受变更后的政策。</p>
-
-    <h2>8. 联系我们</h2>
-    <p>运营者：FocusCamp（个人开发者）<br>
+    <h2>12. 联系我们</h2>
+    <p>个人信息处理者：FocusCamp（个人开发者）<br>
+    个人信息保护负责人：FocusCamp 开发者<br>
     联系邮箱：<a href="mailto:tjpuhqq@126.com">tjpuhqq@126.com</a></p>
 
     <h1 style="margin-top:56px">服务条款</h1>
@@ -139,38 +166,29 @@
 
     <h2>1. 服务内容</h2>
     <p>本应用提供专注计时、学习记录与统计、营地场景布置、角色换装、抽奖与商城等虚拟内容，以及可选的内购会员服务。</p>
-
     <h2>2. 使用许可</h2>
-    <p>我们授予你一项个人的、非独占的、不可转让的许可，用于在你自己拥有的 Apple 设备上使用本应用。你不得对本应用进行反向工程、破解、二次分发或用于违法用途。</p>
-
+    <p>我们授予你个人的、非独占的、不可转让的许可，用于在你自己拥有的 Apple 设备上使用本应用。你不得反向工程、破解、二次分发或用于违法用途。</p>
     <h2>3. 会员与内购</h2>
     <ul>
-      <li>订阅分为月度、年度自动续期订阅与永久买断三种，价格以 App Store 页面显示为准；</li>
-      <li>自动续期订阅会在当前周期结束前 24 小时内自动扣费，除非你在 Apple ID 设置中提前关闭自动续订；</li>
-      <li>免费试用仅限新订阅用户，每个订阅仅可享受一次，试用期结束后自动转为付费订阅；</li>
-      <li>退款由 Apple 依据其退款政策处理，我们无权直接退款；</li>
-      <li>换机或重装后可通过「恢复购买」找回已购权益。</li>
+      <li>订阅含月度、年度自动续期订阅及永久买断，价格以 App Store 页面显示为准；</li>
+      <li>自动续期订阅在当前周期结束前 24 小时内自动扣费，除非你在 Apple ID 设置中提前关闭；</li>
+      <li>免费试用仅限新订阅用户，每个订阅仅可享受一次，试用结束后自动转为付费订阅；</li>
+      <li>退款由 Apple 依其政策处理；换机或重装后可通过「恢复购买」找回权益。</li>
     </ul>
-
     <h2>4. 虚拟物品与抽奖</h2>
     <ul>
-      <li>金币、积分、抽奖券、服饰与家具等均为应用内虚拟内容，仅可在本应用内使用，<strong>不具有现金价值，不可兑换、不可转让</strong>；</li>
-      <li>抽奖结果由服务端规则或本地随机算法产生，具体概率与奖池以应用内公示为准；</li>
-      <li>我们可能不定期调整虚拟物品的获取方式与展示方式，但不影响已获得的权益。</li>
+      <li>金币、积分、抽奖券、服饰与家具为应用内虚拟内容，<strong>不具现金价值，不可兑换或转让</strong>；</li>
+      <li>抽奖结果由应用内公示的规则或随机算法产生；</li>
+      <li>我们可能调整虚拟物品的获取方式，但不影响已获得的权益。</li>
     </ul>
-
-    <h2>5. 用户行为规范</h2>
-    <p>你不得利用本应用从事违反法律法规、侵犯他人权益或干扰服务正常运行的行为。</p>
-
-    <h2>6. 免责声明</h2>
-    <p>本应用按「现状」提供。我们会尽力保证服务稳定与数据安全，但不对因设备故障、系统升级、误删除、第三方服务中断等导致的损失承担责任。请勿将本应用作为唯一的学习记录备份手段；重要的学习数据建议开启 iCloud 备份。</p>
-
+    <h2>5. 行为规范</h2>
+    <p>你不得利用本应用从事违法活动、侵犯他人权益或干扰服务正常运行。</p>
+    <h2>6. 免责</h2>
+    <p>本应用按「现状」提供。因设备故障、系统升级、误删除或第三方服务中断导致的损失，我们不承担责任。请勿将其作为学习数据的唯一备份手段。</p>
     <h2>7. 服务变更与终止</h2>
-    <p>我们可能因业务调整更新、暂停或终止部分功能，重大变更会提前在应用内告知。</p>
-
+    <p>我们可能更新、暂停或终止部分功能，重大变更会提前在应用内告知。</p>
     <h2>8. 适用法律</h2>
-    <p>本条款适用中华人民共和国法律。因本条款产生的争议，双方应友好协商解决。</p>
-
+    <p>本条款适用中华人民共和国法律。但如果你所在国家/地区的消费者保护强制性规定赋予你更高保护，该等规定优先适用。</p>
     <h2>9. 联系方式</h2>
     <p>邮箱：<a href="mailto:tjpuhqq@126.com">tjpuhqq@126.com</a></p>
   </main>
@@ -180,77 +198,101 @@
     <h1>Privacy Policy</h1>
     <div class="updated">Last updated: December 2, 2026 · Effective: December 2, 2026</div>
 
-    <p>This Privacy Policy explains how FocusCamp ("the App") collects, uses, stores, and protects your information. The operator is <strong>FocusCamp (independent developer)</strong> ("we", "us"). By using the App you agree to this policy.</p>
+    <p>This Privacy Policy explains how FocusCamp ("the App") collects, uses, stores, and protects your personal information. The data controller is <strong>FocusCamp (independent developer)</strong> ("we", "us"). Contact details are in Section 12. By using the App you agree to this policy.</p>
 
     <div class="note">
-      <strong>In short:</strong> your study records, focus data, campsite layouts, and wardrobe data stay on your own device. We run no servers, build no user profiles, serve no ads, and never sell or share your personal information.
+      <strong>In short:</strong> your study records, focus data, campsite layouts, and wardrobe data stay on your own device. We operate no user database servers, build no profiles, serve no ads, and never sell or share your personal information.
     </div>
 
     <h2>1. Information We Process</h2>
-
-    <h3>1.1 Data stored only on your device</h3>
     <table>
       <tr><th>Categories</th><td>Focus sessions, study plans and subjects, study records and statistics, daily tasks and badge progress, campsite layouts and camera presets, wardrobe and owned items, coins and points, nickname, avatar and preferences</td></tr>
-      <tr><th>Location</th><td>Local app database and files on your device</td></tr>
+      <tr><th>How</th><td>Stored and computed locally on your device only</td></tr>
       <tr><th>Purpose</th><td>Providing timer, statistics, layout, outfit, and reward features</td></tr>
-      <tr><th>Uploaded?</th><td>No, unless you explicitly enable iCloud backup</td></tr>
+      <tr><th>Retention</th><td>Until you delete the data or uninstall the App</td></tr>
     </table>
 
-    <h3>1.2 Camera and focus supervision</h3>
-    <p>You may optionally enable AI focus supervision. It uses an <strong>on-device machine learning model</strong> to determine whether you are present and focused.</p>
+    <h2>2. Camera and On-Device AI</h2>
+    <p>You may optionally enable focus supervision, which uses an <strong>on-device machine learning model</strong> to determine whether you are present and focused.</p>
     <ul>
       <li>Camera frames are <strong>never</strong> uploaded or saved as images or videos;</li>
       <li>Only an on-device "focused / distracted" result is produced for statistics;</li>
-      <li>You can disable it at any time without affecting basic timers.</li>
+      <li>Camera permission is requested separately before use; declining does not affect basic timers;</li>
+      <li>You can revoke permission at any time in iOS Settings (withdrawal does not affect prior lawful processing).</li>
     </ul>
 
-    <h3>1.3 iCloud backup (optional)</h3>
-    <p>If you enable iCloud backup, a consistent snapshot of the local database is written to an iCloud container under <strong>your own Apple ID</strong>. The data is stored and encrypted by Apple; we cannot access it. You can disable and delete it at any time.</p>
+    <h2>3. iCloud Backup (Optional)</h2>
+    <p>If you enable iCloud backup, a consistent snapshot of the local database is written to an iCloud container under <strong>your own Apple ID</strong>. Apple stores and encrypts it; we cannot access it. Because Apple's servers may be located outside your country, enabling this feature constitutes your <strong>separate consent</strong> to an international transfer of the backup. You can disable and delete it at any time.</p>
 
-    <h3>1.4 In-app purchases</h3>
-    <p>Subscriptions and the lifetime unlock are purchased through the Apple App Store. <strong>We never receive or store your payment details.</strong> We only receive purchase receipts from Apple to verify entitlements on your device.</p>
+    <h2>4. In-App Purchases</h2>
+    <p>Subscriptions and the lifetime unlock are processed by the Apple App Store. We <strong>never receive or store your payment details</strong>; we only receive purchase receipts to verify entitlements on your device.</p>
 
-    <h3>1.5 What we do not collect</h3>
+    <h2>5. What We Do Not Collect</h2>
     <ul>
-      <li>No contacts, messages, call logs, or location history;</li>
+      <li>No contacts, messages, call logs, or precise location history;</li>
       <li>No advertising identifier (IDFA) and no cross-app tracking;</li>
-      <li>No third-party advertising or analytics SDKs;</li>
+      <li>No third-party advertising or behavioral analytics SDKs;</li>
       <li>No account registration, phone number, or government ID.</li>
     </ul>
 
-    <h2>2. Sharing and Disclosure</h2>
-    <p>We do not sell, rent, or share your personal information. Data processing is limited to:</p>
+    <h2>6. Sharing and Disclosure</h2>
+    <p>We do not sell, rent, or share your personal information. Processing is limited to:</p>
     <ul>
-      <li><strong>Apple Inc.</strong> — payments, receipt validation, and iCloud sync (only if you enable it);</li>
-      <li><strong>Legal requirements</strong> — where required by applicable law or a competent authority.</li>
+      <li><strong>Apple Inc.</strong> — payments, receipt validation, and iCloud sync (only if enabled);</li>
+      <li><strong>Legal requirements</strong> — where required by applicable law or valid legal process.</li>
     </ul>
+    <p>The App uses no other processors.</p>
 
-    <h2>3. Storage and Security</h2>
+    <h2>7. Storage and Security</h2>
     <ul>
       <li>Data resides on your device inside the iOS app sandbox;</li>
       <li>iCloud backups are encrypted in transit and at rest by Apple;</li>
-      <li>We operate no server that stores your study content.</li>
+      <li>We operate no server storing your study content;</li>
+      <li>We apply reasonable safeguards, but no technology guarantees absolute security.</li>
     </ul>
 
-    <h2>4. Retention and Deletion</h2>
+    <h2>8. Your Rights</h2>
+    <p>You may access, correct, delete, export, or restrict processing of your data, and withdraw consent at any time. Because data is stored on your device, you can exercise these rights through the App or by uninstalling it. Contact us for assistance; we respond within 15 business days.</p>
+
+    <h2>9. Regional Rights</h2>
+    <h3>EEA, EU and UK (GDPR / UK GDPR)</h3>
     <ul>
-      <li>Local data is retained until you delete it or uninstall the App;</li>
-      <li>Uninstalling removes the local database;</li>
-      <li>iCloud backups can be disabled and deleted in the App or via iCloud settings;</li>
-      <li>Contact us at the email below if you need further assistance.</li>
+      <li>Legal bases: performance of contract (core features and purchases), consent (camera, iCloud backup), legitimate interests (security and stability);</li>
+      <li>Rights: access, rectification, erasure, restriction, objection, portability, withdrawal of consent;</li>
+      <li>You may lodge a complaint with your local supervisory authority;</li>
+      <li>No automated decision-making or profiling;</li>
+      <li>Where data is transferred to third countries (Apple Inc., USA), appropriate safeguards such as Apple's Standard Contractual Clauses apply.</li>
+    </ul>
+    <h3>California, USA (CCPA / CPRA)</h3>
+    <ul>
+      <li><strong>We do not sell or share your personal information</strong>; the "Do Not Sell or Share My Personal Information" opt-out does not apply to our practices;</li>
+      <li>You have the right to know, delete, correct, limit use of sensitive personal information, and to be free from discrimination;</li>
+      <li>Exercising these rights will not degrade your experience.</li>
+    </ul>
+    <h3>Japan (APPI)</h3>
+    <ul>
+      <li>Purpose of use: as described in Section 1, limited to providing App features;</li>
+      <li>No provision to third parties except as described in Section 6;</li>
+      <li>Cross-border provision: with iCloud backup enabled, data is stored by Apple Inc. in the United States;</li>
+      <li>Requests for disclosure, correction, addition, suspension of use, or deletion can be made via Section 12.</li>
+    </ul>
+    <h3>Korea (PIPA)</h3>
+    <ul>
+      <li>Purpose, items, and retention period: as described in Section 1;</li>
+      <li>Data subject rights: access, correction, deletion, and suspension of processing, exercisable via Section 12;</li>
+      <li>Destruction: uninstalling the App or deleting data destroys it; electronic files are deleted irrecoverably;</li>
+      <li>Privacy officer: see Section 12.</li>
     </ul>
 
-    <h2>5. Your Rights</h2>
-    <p>You have the right to access, correct, export, and delete your data. Because it is stored on your device, you can exercise these rights through the App or by uninstalling it.</p>
+    <h2>10. Children</h2>
+    <p>The App is not directed to children under 13, and we do not knowingly collect their personal information. Some EU member states and Korea apply higher thresholds; guardians may contact us for deletion.</p>
 
-    <h2>6. Children's Privacy</h2>
-    <p>The App is not directed to children under 13, and we do not knowingly collect their personal information. Guardians may contact us for removal.</p>
+    <h2>11. Changes</h2>
+    <p>Material changes will be announced in the App or on this page with a revised date. Material changes to purposes or categories will require renewed consent where required by law.</p>
 
-    <h2>7. Changes</h2>
-    <p>Material changes will be announced in the App or on this page, and the "Last updated" date will be revised.</p>
-
-    <h2>8. Contact</h2>
-    <p>Operator: FocusCamp (independent developer)<br>
+    <h2>12. Contact</h2>
+    <p>Data controller: FocusCamp (independent developer)<br>
+    Privacy officer: FocusCamp Developer<br>
     Email: <a href="mailto:tjpuhqq@126.com">tjpuhqq@126.com</a></p>
 
     <h1 style="margin-top:56px">Terms of Service</h1>
@@ -258,45 +300,303 @@
 
     <h2>1. The Service</h2>
     <p>The App provides focus timers, study records and statistics, campsite decoration, character outfits, lottery and shop features, and optional membership purchases.</p>
-
     <h2>2. License</h2>
-    <p>We grant you a personal, non-exclusive, non-transferable license to use the App on Apple devices you own. You may not reverse engineer, crack, redistribute, or use the App unlawfully.</p>
-
+    <p>We grant you a personal, non-exclusive, non-transferable license to use the App on Apple devices you own. You may not reverse engineer, crack, redistribute, or use it unlawfully.</p>
     <h2>3. Membership and Purchases</h2>
     <ul>
       <li>Plans include monthly and yearly auto-renewable subscriptions and a one-time lifetime unlock; prices are shown on the App Store;</li>
       <li>Subscriptions renew automatically within 24 hours before the end of the current period unless auto-renew is turned off in your Apple ID settings;</li>
       <li>Free trials are for new subscribers only, once per subscription, and convert to paid subscriptions afterwards;</li>
-      <li>Refunds are handled by Apple under its refund policy;</li>
-      <li>Use "Restore Purchase" to recover entitlements after reinstalling or switching devices.</li>
+      <li>Refunds are handled by Apple; use "Restore Purchase" after reinstalling or switching devices.</li>
     </ul>
-
     <h2>4. Virtual Items and Lottery</h2>
     <ul>
       <li>Coins, points, tickets, outfits, and furniture are virtual items usable only inside the App; they have <strong>no cash value and are non-transferable</strong>;</li>
-      <li>Lottery results are produced by the rules or random algorithms described in the App;</li>
+      <li>Lottery outcomes follow the rules or random algorithms disclosed in the App;</li>
       <li>We may adjust how virtual items are obtained without affecting entitlements already granted.</li>
     </ul>
-
     <h2>5. Acceptable Use</h2>
     <p>You may not use the App to violate laws, infringe others' rights, or interfere with the service.</p>
-
     <h2>6. Disclaimer</h2>
-    <p>The App is provided "as is". We work to keep it stable and your data safe but are not liable for losses caused by device failure, OS updates, accidental deletion, or third-party outages. Do not treat the App as your only backup of study data.</p>
-
+    <p>The App is provided "as is". We are not liable for losses caused by device failure, OS updates, accidental deletion, or third-party outages. Do not treat the App as your only backup of study data.</p>
     <h2>7. Changes and Termination</h2>
     <p>We may update, suspend, or discontinue features; material changes will be announced in the App.</p>
-
     <h2>8. Governing Law</h2>
-    <p>These terms are governed by the laws of the People's Republic of China.</p>
-
+    <p>These terms are governed by the laws of the People's Republic of China, without prejudice to mandatory consumer protection rules in your country of residence, which prevail where they grant you greater protection.</p>
     <h2>9. Contact</h2>
     <p>Email: <a href="mailto:tjpuhqq@126.com">tjpuhqq@126.com</a></p>
   </main>
 
+  <!-- ================= 日本語 ================= -->
+  <main id="doc-ja" hidden>
+    <h1>プライバシーポリシー</h1>
+    <div class="updated">最終更新日：2026年12月2日 ／ 施行日：2026年12月2日</div>
+
+    <p>本ポリシーは、FocusCamp（以下「本アプリ」）が個人情報をどのように取り扱うかを説明するものです。個人情報の取扱事業者は <strong>FocusCamp（個人開発者）</strong>（以下「当方」）です。連絡先は第12条に記載しています。本アプリを利用することで、本ポリシーに同意したものとみなされます。</p>
+
+    <div class="note">
+      <strong>要点：</strong>学習記録・集中データ・キャンプのレイアウト・衣装データは、すべてお客様の端末内に保存されます。当方はユーザーデータベースのサーバーを運用せず、プロファイリングも広告配信も行わず、個人情報を第三者に販売・共有しません。
+    </div>
+
+    <h2>1. 取り扱う情報</h2>
+    <table>
+      <tr><th>情報の種類</th><td>集中時間、学習計画・科目、学習記録と統計、デイリータスクとバッジの進捗、キャンプ配置とカメラプリセット、衣装と所持アイテム、コインとポイント、ニックネーム・アバター等の設定</td></tr>
+      <tr><th>取扱方法</th><td>端末内でのみ保存・計算</td></tr>
+      <tr><th>利用目的</th><td>タイマー、統計、レイアウト、着せ替え、報酬などの機能の提供</td></tr>
+      <tr><th>保存期間</th><td>お客様が削除するか、本アプリをアンインストールするまで</td></tr>
+    </table>
+
+    <h2>2. カメラと端末内AI</h2>
+    <p>本アプリは任意でカメラによる集中監視を利用できます。これは<strong>端末内で動作する機械学習モデル</strong>により、在席・集中の判定を行うものです。</p>
+    <ul>
+      <li>映像フレームは<strong>一切</strong>送信されず、画像・動画として保存されません；</li>
+      <li>端末内で「集中／集中していない」の判定結果のみを生成し、統計に利用します；</li>
+      <li>利用前にカメラ権限を個別に要求します。拒否しても基本のタイマー機能に影響はありません；</li>
+      <li>iOSの設定からいつでも権限を取消できます（取消前に成立した取扱いには影響しません）。</li>
+    </ul>
+
+    <h2>3. iCloudバックアップ（任意）</h2>
+    <p>iCloudバックアップを有効にすると、ローカルデータベースのスナップショットを<strong>お客様ご自身のApple IDのiCloudコンテナ</strong>に保存します。データはAppleが暗号化して保管し、当方は内容にアクセスできません。Appleのサーバーが国外に所在する場合があるため、本機能の有効化はバックアップの<strong>国外移転についての個別の同意</strong>とみなされます。いつでも無効化・削除できます。</p>
+
+    <h2>4. アプリ内課金</h2>
+    <p>サブスクリプションおよび永久購入はApple App Storeを通じて処理されます。当方は<strong>支払情報を受け取らず、保存しません</strong>。端末内での権利確認のため、購入レシートのみを受け取ります。</p>
+
+    <h2>5. 取得しない情報</h2>
+    <ul>
+      <li>連絡先、メッセージ、通話履歴、正確な位置情報履歴；</li>
+      <li>広告識別子（IDFA）、アプリ間トラッキング；</li>
+      <li>第三者の広告・行動分析SDK；</li>
+      <li>アカウント登録、電話番号、身分証明書情報。</li>
+    </ul>
+
+    <h2>6. 第三者提供</h2>
+    <p>当方は個人情報を販売・貸与・共有しません。以下の場合に限り取り扱います。</p>
+    <ul>
+      <li><strong>Apple Inc.</strong>：決済・レシート検証、iCloud同期（有効時のみ）；</li>
+      <li><strong>法令に基づく場合</strong>：法令または権限ある機関の適法な手続による場合。</li>
+    </ul>
+    <p>その他の委託先はありません。</p>
+
+    <h2>7. 保管と安全管理</h2>
+    <ul>
+      <li>データは端末内のiOSサンドボックスに保存されます；</li>
+      <li>iCloudバックアップはAppleにより暗号化して送受信・保管されます；</li>
+      <li>当方は学習内容を保存するサーバーを運用していません；</li>
+      <li>合理的な安全管理措置を講じますが、技術的に完全な安全を保証するものではありません。</li>
+    </ul>
+
+    <h2>8. お客様の権利</h2>
+    <p>個人情報の開示、訂正、追加、利用停止、削除、同意の撤回を請求できます。データは端末内にあるため、アプリ内機能またはアンインストールにより行使できます。ご不明な点は第12条の窓口へご連絡ください。15営業日以内に回答します。</p>
+
+    <h2>9. 地域ごとの追加的权利</h2>
+    <h3>EU・EEA・英国（GDPR / UK GDPR）</h3>
+    <ul>
+      <li>処理の法的根拠：契約の履行（基本機能・課金）、同意（カメラ・iCloud）、正当な利益（安全性・安定性）；</li>
+      <li>権利：アクセス、訂正、削除、処理の制限、異議、データポータビリティ、同意の撤回；</li>
+      <li>所在国の監督機関に苦情を申し立てることができます；</li>
+      <li>自動化された意思決定やプロファイリングは行いません；</li>
+      <li>第三国（米国のApple Inc.）への移転は、Appleの標準契約条項等の適切な保護措置に基づきます。</li>
+    </ul>
+    <h3>米国カリフォルニア州（CCPA / CPRA）</h3>
+    <ul>
+      <li><strong>当方は個人情報を販売・共有しません</strong>；</li>
+      <li>知る権利、削除、訂正、機微情報の利用制限、差別を受けない権利を有します；</li>
+      <li>権利行使によりサービス品質が低下することはありません。</li>
+    </ul>
+    <h3>日本（個人情報保護法）</h3>
+    <ul>
+      <li>利用目的：第1条のとおり、本アプリ機能の提供に限られます；</li>
+      <li>第三者提供：第6条の場合を除き行いません；</li>
+      <li>外国にある第三者への提供：iCloudバックアップ有効時、米国のApple Inc.が保管します；</li>
+      <li>開示等の請求は第12条の窓口で受け付けます。</li>
+    </ul>
+    <h3>韓国（個人情報保護法 / PIPA）</h3>
+    <ul>
+      <li>処理目的・項目・保存期間：第1条のとおり；</li>
+      <li>情報主体の権利：閲覧、訂正、削除、処理停止（第12条の窓口で行使可能）；</li>
+      <li>破棄手続：アンインストールまたは削除により破棄され、電子的ファイルは復元不能な方法で削除されます；</li>
+      <li>個人情報保護責任者：第12条を参照。</li>
+    </ul>
+
+    <h2>10. 未成年者の保護</h2>
+    <p>本アプリは13歳未満の児童を対象としておらず、児童の個人情報を意図的に取得しません。保護者の方は第12条の窓口へご連絡ください。</p>
+
+    <h2>11. 本ポリシーの変更</h2>
+    <p>重要な変更はアプリ内または本ページで告知し、上部の日付を更新します。利用目的・種類の重要な変更については、必要に応じて改めて同意を取得します。</p>
+
+    <h2>12. お問い合わせ</h2>
+    <p>事業者：FocusCamp（個人開発者）<br>
+    個人情報保護管理者：FocusCamp 開発者<br>
+    メール：<a href="mailto:tjpuhqq@126.com">tjpuhqq@126.com</a></p>
+
+    <h1 style="margin-top:56px">利用規約</h1>
+    <div class="updated">最終更新日：2026年12月2日</div>
+
+    <h2>1. サービス内容</h2>
+    <p>本アプリは、集中タイマー、学習記録と統計、キャンプの配置、着せ替え、抽選・ショップなどの仮想コンテンツ、および任意の会員課金を提供します。</p>
+    <h2>2. 利用許諾</h2>
+    <p>当方は、お客様が所有するAppleデバイス上で本アプリを利用する、個人的・非独占的・譲渡不能な許諾を付与します。リバースエンジニアリング、改変、再配布、違法な利用を禁じます。</p>
+    <h2>3. 会員と課金</h2>
+    <ul>
+      <li>月額・年額の自動更新サブスクリプションおよび永久購入があり、価格はApp Storeに表示されます；</li>
+      <li>自動更新は期間終了24時間以内に課金されます（Apple ID設定で事前に停止可能）；</li>
+      <li>無料トライアルは新規購読者のみ、各サブスクリプションにつき1回です；</li>
+      <li>返金はAppleのポリシーに従います。再インストール後は「購入の復元」をご利用ください。</li>
+    </ul>
+    <h2>4. 仮想アイテムと抽選</h2>
+    <ul>
+      <li>コイン、ポイント、チケット、衣装、家具はアプリ内限定の仮想コンテンツであり、<strong>現金価値はなく、換金・譲渡はできません</strong>；</li>
+      <li>抽選結果はアプリ内に表示する規則または乱数アルゴリズムにより決定されます；</li>
+      <li>既得の権利に影響しない範囲で取得方法を変更する場合があります。</li>
+    </ul>
+    <h2>5. 禁止事項</h2>
+    <p>法令違反、第三者の権利侵害、サービスの正常な運営を妨げる行為を禁じます。</p>
+    <h2>6. 免責</h2>
+    <p>本アプリは現状有姿で提供されます。端末故障、OS更新、誤削除、第三者サービスの停止による損害について責任を負いません。学習データの唯一のバックアップとして使用しないでください。</p>
+    <h2>7. サービスの変更・終了</h2>
+    <p>機能の更新・停止・終了を行う場合があり、重要な変更は事前にアプリ内で告知します。</p>
+    <h2>8. 準拠法</h2>
+    <p>本規約は中華人民共和国法に準拠します。ただし、お客様の居住国の消費者保護に関する強行法規がより厚い保護を与える場合は、その限りで優先します。</p>
+    <h2>9. お問い合わせ</h2>
+    <p>メール：<a href="mailto:tjpuhqq@126.com">tjpuhqq@126.com</a></p>
+  </main>
+
+  <!-- ================= 한국어 ================= -->
+  <main id="doc-ko" hidden>
+    <h1>개인정보 처리방침</h1>
+    <div class="updated">최종 수정일: 2026년 12월 2일 · 시행일: 2026년 12월 2일</div>
+
+    <p>본 방침은 FocusCamp(이하 "본 앱")가 개인정보를 어떻게 처리하는지 설명합니다. 개인정보 처리자는 <strong>FocusCamp(개인 개발자)</strong>(이하 "당사")이며, 연락처는 제12조에 있습니다. 본 앱을 사용하면 본 방침에 동의한 것으로 간주됩니다.</p>
+
+    <div class="note">
+      <strong>요약:</strong> 학습 기록, 집중 데이터, 캠프 배치, 의상 데이터는 모두 사용자의 기기 안에만 저장됩니다. 당사는 사용자 데이터베이스 서버를 운영하지 않고, 프로파일링과 광고를 하지 않으며, 개인정보를 제3자에게 판매하거나 공유하지 않습니다.
+    </div>
+
+    <h2>1. 처리하는 정보</h2>
+    <table>
+      <tr><th>정보 항목</th><td>집중 시간, 학습 계획·과목, 학습 기록·통계, 일일 과제·배지 진행도, 캠프 배치·카메라 프리셋, 의상·보유 아이템, 코인·포인트, 닉네임·아바타 등 설정</td></tr>
+      <tr><th>처리 방법</th><td>기기 내에서만 저장·계산</td></tr>
+      <tr><th>이용 목적</th><td>타이머, 통계, 배치, 코디, 보상 기능 제공</td></tr>
+      <tr><th>보유 기간</th><td>사용자가 삭제하거나 앱을 삭제할 때까지</td></tr>
+    </table>
+
+    <h2>2. 카메라와 온디바이스 AI</h2>
+    <p>본 앱은 선택적으로 카메라 집중 감독을 사용할 수 있으며, <strong>기기 내에서 실행되는 머신러닝 모델</strong>로 재석·집중 여부를 판단합니다.</p>
+    <ul>
+      <li>영상 프레임은 <strong>절대</strong> 전송되지 않으며 이미지·영상으로 저장되지 않습니다;</li>
+      <li>기기 내에서 "집중/비집중" 판단 결과만 생성하여 통계에 사용합니다;</li>
+      <li>사용 전 카메라 권한을 별도로 요청하며, 거부해도 기본 타이머 기능은 정상 동작합니다;</li>
+      <li>iOS 설정에서 언제든지 권한을 철회할 수 있습니다(철회 전 처리의 적법성에는 영향이 없습니다).</li>
+    </ul>
+
+    <h2>3. iCloud 백업(선택)</h2>
+    <p>iCloud 백업을 켜면 로컬 데이터베이스의 일관성 스냅샷을 <strong>사용자 본인의 Apple ID iCloud 컨테이너</strong>에 저장합니다. 데이터는 Apple이 암호화하여 보관하며 당사는 내용에 접근할 수 없습니다. Apple 서버가 국외에 있을 수 있으므로, 본 기능의 활성화는 백업 데이터의 <strong>국외 이전에 대한 별도 동의</strong>로 간주됩니다. 언제든지 해제·삭제할 수 있습니다.</p>
+
+    <h2>4. 인앱 결제</h2>
+    <p>구독과 영구 구매는 Apple App Store를 통해 처리됩니다. 당사는 <strong>결제 정보를 수신하거나 저장하지 않으며</strong>, 기기 내 권한 확인을 위한 영수증만 받습니다.</p>
+
+    <h2>5. 수집하지 않는 정보</h2>
+    <ul>
+      <li>연락처, 메시지, 통화 기록, 정확한 위치 이력;</li>
+      <li>광고 식별자(IDFA), 앱 간 추적;</li>
+      <li>제3자 광고·행태 분석 SDK;</li>
+      <li>계정 가입, 전화번호, 신분증 정보.</li>
+    </ul>
+
+    <h2>6. 제3자 제공 및 위탁</h2>
+    <p>당사는 개인정보를 판매·대여·공유하지 않습니다. 다음의 경우에만 처리합니다.</p>
+    <ul>
+      <li><strong>Apple Inc.</strong>: 결제, 영수증 검증, iCloud 동기화(사용 시에만);</li>
+      <li><strong>법령에 따른 경우</strong>: 법령 또는 권한 있는 기관의 적법한 절차.</li>
+    </ul>
+    <p>그 밖의 수탁자는 없습니다.</p>
+
+    <h2>7. 보관 및 안전성 확보</h2>
+    <ul>
+      <li>데이터는 기기 내 iOS 샌드박스에 저장됩니다;</li>
+      <li>iCloud 백업은 Apple이 암호화하여 전송·보관합니다;</li>
+      <li>당사는 학습 내용을 저장하는 서버를 운영하지 않습니다;</li>
+      <li>합리적인 안전조치를 적용하지만 기술적으로 완전한 안전을 보장하지는 않습니다.</li>
+    </ul>
+
+    <h2>8. 정보주체의 권리</h2>
+    <p>열람, 정정, 삭제, 처리정지, 동의 철회를 요구할 수 있습니다. 데이터가 기기 내에 있으므로 앱 기능 또는 삭제로 직접 행사할 수 있으며, 문의 시 15영업일 이내에 답변합니다.</p>
+
+    <h2>9. 지역별 추가 권리</h2>
+    <h3>EU·EEA·영국(GDPR / UK GDPR)</h3>
+    <ul>
+      <li>처리 근거: 계약 이행(핵심 기능·결제), 동의(카메라·iCloud), 정당한 이익(안전성·안정성);</li>
+      <li>권리: 열람, 정정, 삭제, 처리 제한, 반대, 데이터 이동, 동의 철회;</li>
+      <li>거주 국가의 감독기관에 불만을 제기할 수 있습니다;</li>
+      <li>자동화된 의사결정이나 프로파일링을 하지 않습니다;</li>
+      <li>제3국(미국 Apple Inc.) 이전은 Apple의 표준계약조항 등 적절한 보호조치에 근거합니다.</li>
+    </ul>
+    <h3>미국 캘리포니아주(CCPA / CPRA)</h3>
+    <ul>
+      <li><strong>당사는 개인정보를 판매하거나 공유하지 않습니다</strong>;</li>
+      <li>알 권리, 삭제, 정정, 민감정보 이용 제한, 차별받지 않을 권리가 있습니다;</li>
+      <li>권리 행사로 서비스 품질이 저하되지 않습니다.</li>
+    </ul>
+    <h3>일본(개인정보 보호법)</h3>
+    <ul>
+      <li>이용 목적: 제1조와 같으며 앱 기능 제공에 한정됩니다;</li>
+      <li>제3자 제공: 제6조의 경우를 제외하고 제공하지 않습니다;</li>
+      <li>국외 제3자 제공: iCloud 백업 사용 시 미국 Apple Inc.가 보관합니다;</li>
+      <li>공개 등의 청구는 제12조 연락처로 접수합니다.</li>
+    </ul>
+    <h3>대한민국(개인정보 보호법)</h3>
+    <ul>
+      <li>처리 목적·항목·보유 기간: 제1조와 같습니다;</li>
+      <li>정보주체 권리: 열람, 정정, 삭제, 처리정지(제12조 연락처로 행사 가능);</li>
+      <li>파기 절차: 앱 삭제 또는 데이터 삭제 시 파기되며, 전자적 파일은 복구 불가능한 방법으로 삭제합니다;</li>
+      <li>개인정보 보호책임자: 제12조 참조.</li>
+    </ul>
+
+    <h2>10. 아동의 개인정보</h2>
+    <p>본 앱은 만 13세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 의도적으로 수집하지 않습니다. 보호자는 제12조 연락처로 삭제를 요청할 수 있습니다.</p>
+
+    <h2>11. 방침의 변경</h2>
+    <p>중요한 변경은 앱 내 또는 본 페이지에 공지하고 상단 날짜를 갱신합니다. 처리 목적·항목의 중요한 변경 시 필요한 경우 다시 동의를 받습니다.</p>
+
+    <h2>12. 문의처</h2>
+    <p>개인정보 처리자: FocusCamp(개인 개발자)<br>
+    개인정보 보호책임자: FocusCamp 개발자<br>
+    이메일: <a href="mailto:tjpuhqq@126.com">tjpuhqq@126.com</a></p>
+
+    <h1 style="margin-top:56px">이용약관</h1>
+    <div class="updated">최종 수정일: 2026년 12월 2일</div>
+
+    <h2>1. 서비스 내용</h2>
+    <p>본 앱은 집중 타이머, 학습 기록·통계, 캠프 배치, 코디, 추첨·상점 등 가상 콘텐츠와 선택적 멤버십 결제를 제공합니다.</p>
+    <h2>2. 이용 허락</h2>
+    <p>당사는 사용자가 소유한 Apple 기기에서 앱을 사용할 수 있는 개인적·비독점적·양도 불가한 라이선스를 부여합니다. 역설계, 변조, 재배포, 불법 사용을 금지합니다.</p>
+    <h2>3. 멤버십과 결제</h2>
+    <ul>
+      <li>월간·연간 자동 갱신 구독과 영구 구매가 있으며 가격은 App Store에 표시됩니다;</li>
+      <li>자동 갱신은 기간 종료 24시간 이내에 청구되며 Apple ID 설정에서 해지할 수 있습니다;</li>
+      <li>무료 체험은 신규 구독자에게 구독당 1회만 제공됩니다;</li>
+      <li>환불은 Apple 정책에 따르며, 재설치 후 "구매 복원"으로 권한을 되찾을 수 있습니다.</li>
+    </ul>
+    <h2>4. 가상 아이템과 추첨</h2>
+    <ul>
+      <li>코인, 포인트, 티켓, 의상, 가구는 앱 내 전용 가상 콘텐츠로 <strong>현금 가치가 없고 환금·양도할 수 없습니다</strong>;</li>
+      <li>추첨 결과는 앱에 공개된 규칙 또는 난수 알고리즘으로 결정됩니다;</li>
+      <li>이미 획득한 권리에 영향을 주지 않는 범위에서 획득 방식을 변경할 수 있습니다.</li>
+    </ul>
+    <h2>5. 금지 행위</h2>
+    <p>법령 위반, 타인의 권리 침해, 서비스 운영 방해 행위를 금지합니다.</p>
+    <h2>6. 면책</h2>
+    <p>본 앱은 현 상태로 제공됩니다. 기기 고장, OS 업데이트, 실수로 인한 삭제, 제3자 서비스 중단으로 인한 손해에 대해 책임지지 않습니다.</p>
+    <h2>7. 서비스 변경 및 종료</h2>
+    <p>기능을 변경·중단·종료할 수 있으며, 중요한 변경은 사전에 앱 내에서 알립니다.</p>
+    <h2>8. 준거법</h2>
+    <p>본 약관은 중화인민공화국 법률에 따릅니다. 다만 거주 국가의 소비자 보호 강행 규정이 더 큰 보호를 제공하는 경우 그 범위에서 우선합니다.</p>
+    <h2>9. 문의</h2>
+    <p>이메일: <a href="mailto:tjpuhqq@126.com">tjpuhqq@126.com</a></p>
+  </main>
+
   <footer>
-    本页面同时提供隐私政策与服务条款，可直接作为 App Store Connect 的隐私政策链接使用。<br>
-    This page hosts both the Privacy Policy and Terms of Service and can be used as the privacy policy URL in App Store Connect.
+    本页面同时提供隐私政策与服务条款，支持中文 / English / 日本語 / 한국어，可作为 App Store Connect 的隐私政策链接使用。
   </footer>
 </div>
 

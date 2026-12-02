@@ -1,22 +1,25 @@
 (function () {
-  function setLang(lang) {
-    var zh = document.getElementById('doc-zh');
-    var en = document.getElementById('doc-en');
-    var btnZh = document.getElementById('btn-zh');
-    var btnEn = document.getElementById('btn-en');
-    if (!zh || !en) return;
+  var LANGS = ['zh', 'en', 'ja', 'ko'];
+  var TITLES = {
+    zh: 'FocusCamp · 隐私政策与服务条款',
+    en: 'FocusCamp · Privacy Policy & Terms',
+    ja: 'FocusCamp · プライバシーポリシーと利用規約',
+    ko: 'FocusCamp · 개인정보 처리방침 및 이용약관'
+  };
 
-    var isZh = lang !== 'en';
-    zh.hidden = !isZh;
-    en.hidden = isZh;
-    if (btnZh) btnZh.className = isZh ? 'on' : '';
-    if (btnEn) btnEn.className = isZh ? '' : 'on';
-    document.documentElement.lang = isZh ? 'zh-CN' : 'en';
-    document.title = isZh
-      ? 'FocusCamp · 隐私政策与服务条款'
-      : 'FocusCamp · Privacy Policy & Terms';
+  function setLang(lang) {
+    if (LANGS.indexOf(lang) < 0) lang = 'zh';
+    LANGS.forEach(function (code) {
+      var doc = document.getElementById('doc-' + code);
+      var btn = document.getElementById('btn-' + code);
+      if (doc) doc.hidden = code !== lang;
+      if (btn) btn.className = code === lang ? 'on' : '';
+    });
+    var langAttr = { zh: 'zh-CN', en: 'en', ja: 'ja', ko: 'ko' }[lang];
+    document.documentElement.lang = langAttr;
+    document.title = TITLES[lang];
     try {
-      localStorage.setItem('legal_lang', isZh ? 'zh' : 'en');
+      localStorage.setItem('legal_lang', lang);
     } catch (e) {}
   }
 
@@ -27,6 +30,12 @@
   try {
     saved = localStorage.getItem('legal_lang');
   } catch (e) {}
-  var prefersEn = (navigator.language || '').toLowerCase().indexOf('zh') !== 0;
-  setLang(saved || (prefersEn ? 'en' : 'zh'));
+
+  var nav = (navigator.language || '').toLowerCase();
+  var detected = 'en';
+  if (nav.indexOf('zh') === 0) detected = 'zh';
+  else if (nav.indexOf('ja') === 0) detected = 'ja';
+  else if (nav.indexOf('ko') === 0) detected = 'ko';
+
+  setLang(saved || detected);
 })();
